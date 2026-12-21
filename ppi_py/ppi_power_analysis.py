@@ -406,7 +406,7 @@ def _get_ppi_corr(grads, grads_hat, inv_hessian, coord=None):
         grads (ndarray): Gradient of the loss function with respect to the parameter evaluated at the labeled data.
         grads_hat (ndarray): Gradient of the loss function with respect to the model parameter evaluated using predictions on the labeled data.
         inv_hessian (ndarray): Inverse of the Hessian of the loss function with respect to the parameter.
-        coord (int, optional): Coordinate for regression coefficients. Must be in {1, ..., d} where d is the shape of the estimand.
+        coord (int, optional): Coordinate for regression coefficients. Must be in {0, ..., d-1} where d is the shape of the estimand.
 
     Returns:
         float: Variance of the classical point estimate.
